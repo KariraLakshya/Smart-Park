@@ -21,8 +21,6 @@
 - [Example Requests](#-example-requests)  
 - [Screenshots](#-screenshots)  
 - [Future Improvements](#-future-improvements)  
-- [Contributing](#-contributing)  
-- [License](#-license)  
 - [Author](#-author)
 
 ---
@@ -189,24 +187,6 @@ To add a screenshot/GIF:
 - Real-time slot updates with WebSockets (socket.io)  
 - Analytics/dashboard for usage and peak predictions  
 - Mobile app or PWA for offline booking
-
----
-
-## 🤝 Contributing
-
-1. Fork the repository  
-2. Create a feature branch: `git checkout -b feature/awesome`  
-3. Commit changes: `git commit -m "feat: add awesome feature"`  
-4. Push: `git push origin feature/awesome`  
-5. Open a Pull Request
-
-Please include clear descriptions and screenshots in PRs.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
