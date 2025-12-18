@@ -1,6 +1,5 @@
 # 🚗 Parking Reservation System
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb)
 ![Status](https://img.shields.io/badge/status-Active-success)
@@ -51,21 +50,23 @@
 ```
 ParkingReservationSystem/
 │
-├── backend/
-│   ├── server.js            # Express server entry
-│   ├── app.js               # App middleware & routes
+├── server/
+│   ├── app.js            # Express server entry
+│   ├── middleware/              # App middleware & routes
+|   ├── seed.js
 │   ├── routes/
-│   ├── controllers/
 │   ├── models/              # Mongoose schemas
 │   └── utils/
 │
-├── frontend/
+├── client/
 │   ├── index.html
+|   ├── booking.html
+|   ├── login.html
+|   ├── dashboard.html
+|   ├── assets/
 │   ├── css/
 │   └── js/
 │
-├── config/
-│   └── db.js
 ├── docs/                    # images, demo gif, screenshots
 ├── .env
 ├── package.json
@@ -114,8 +115,8 @@ NODE_ENV=development
 Add scripts in `package.json` (example):
 ```json
 "scripts": {
-  "start": "node backend/server.js",
-  "dev": "nodemon backend/server.js"
+  "start": "node server/app.js",
+  "dev": "nodemon server/app.js"
 }
 ```
 
@@ -168,17 +169,10 @@ curl http://localhost:5000/api/locations
 
 ## 📸 Screenshots
 
-Place images under `docs/` and reference them here:
-
 | Booking page | Map view |
 |--------------|----------|
 | ![Booking](docs/booking.png) | ![Map](docs/maps.png) |
 
-To add a screenshot/GIF:
-1. Put file in `docs/` folder (create if not present).
-2. Use relative path in the README (example above).
-
----
 
 ## 🚀 Future Improvements
 
